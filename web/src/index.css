@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    font-size: 16px;
+    line-height: 1.4;
+
+    /* Tema “pastel” (tokens). Usar siempre vía variables, no colores sueltos. */
+    --ui-bg-0: #d8dcc8;
+    --ui-bg-1: #c3c9b0;
+    --ui-page-bg: linear-gradient(180deg, var(--ui-bg-0), var(--ui-bg-1));
+
+    --ui-surface: #ffffff;
+    --ui-surface-soft: #eef1e6;
+
+    --ui-text: #1c2d22;
+    --ui-text-muted: rgba(28, 45, 34, 0.72);
+
+    --ui-border: rgba(28, 45, 34, 0.16);
+    --ui-border-strong: rgba(28, 45, 34, 0.28);
+
+    --ui-brand-700: #2f5f3b;
+    --ui-brand-600: #3c7447;
+    --ui-brand-500: #4a8a58;
+    --ui-brand-soft: rgba(74, 138, 88, 0.14);
+
+    --ui-danger: #b00020;
+
+    --ui-radius-card: 14px;
+    --ui-radius-input: 12px;
+    --ui-radius-pill: 9999px;
+
+    --ui-shadow-sm: 0 10px 22px rgba(17, 35, 22, 0.14);
+    --ui-shadow-xs: 0 6px 14px rgba(17, 35, 22, 0.12);
+
+    --ui-focus: 0 0 0 4px rgba(74, 138, 88, 0.24);
+
+    color: var(--ui-text);
+    background: var(--ui-page-bg);
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+  }
+
+  a {
+    color: inherit;
+  }
+}
